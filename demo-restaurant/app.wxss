@@ -1,0 +1,34 @@
+page {
+  background-color: #FFF7ED;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #3E2723;
+  font-size: 28rpx;
+}
+.container { padding: 24rpx; box-sizing: border-box; }
+.card {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 28rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(192, 57, 43, 0.08);
+}
+.btn-primary {
+  background: linear-gradient(135deg, #E74C3C, #C0392B);
+  color: #FFFFFF;
+  border-radius: 999rpx;
+  font-size: 32rpx;
+  padding: 22rpx 0;
+  text-align: center;
+}
+.price { color: #C0392B; font-weight: bold; }
+.muted { color: #A1887F; font-size: 24rpx; }
+.stepper { display: flex; align-items: center; gap: 16rpx; }
+.stepper .step-btn {
+  width: 52rpx; height: 52rpx; line-height: 50rpx;
+  border-radius: 50%; text-align: center; font-size: 36rpx;
+  background: #FBE9E7; color: #C0392B;
+}
+.stepper .step-btn.plus { background: #C0392B; color: #FFFFFF; }
+.stepper .step-num { min-width: 40rpx; text-align: center; font-weight: bold; }
+.empty { text-align: center; padding: 120rpx 0; color: #A1887F; }
+.empty .empty-icon { font-size: 96rpx; margin-bottom: 24rpx; }

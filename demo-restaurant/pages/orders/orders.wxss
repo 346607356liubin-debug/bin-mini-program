@@ -1,0 +1,8 @@
+.order-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10rpx; }
+.order-no { font-weight: bold; font-size: 30rpx; }
+.status { background: #FFF3E0; color: #E65100; padding: 6rpx 22rpx; border-radius: 999rpx; font-size: 26rpx; }
+.status.done { background: #E8F5E9; color: #2E7D32; }
+.line { display: flex; justify-content: space-between; padding: 12rpx 0; border-bottom: 1rpx solid #F5E6DA; }
+.order-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 16rpx; }
+.big { font-size: 38rpx; }
+.go-menu { margin: 40rpx 80rpx 0; }

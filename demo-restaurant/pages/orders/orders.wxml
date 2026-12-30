@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="empty" wx:if="{{orders.length === 0}}">
+    <view class="empty-icon">🧾</view>
+    <view>还没有订单，先去点些好吃的吧</view>
+    <view class="btn-primary go-menu" bindtap="goMenu">去点餐</view>
+  </view>
+
+  <view class="card" wx:for="{{orders}}" wx:key="orderNo" data-index="{{index}}" bindtap="advanceStatus">
+    <view class="order-head">
+      <text class="order-no">订单号 {{item.orderNo}}</text>
+      <text class="status {{item.status === '已完成' ? 'done' : ''}}">{{item.status}}</text>
+    </view>
+    <view class="muted">{{item.createdAt}} · 桌号 {{item.tableNo}} · {{item.taste}}</view>
+    <view class="line" wx:for="{{item.items}}" wx:for-item="dish" wx:key="id">
+      <text>{{dish.emoji}} {{dish.name}} × {{dish.qty}}</text>
+      <text>¥{{dish.subtotal}}</text>
+    </view>
+    <view class="muted" wx:if="{{item.remark}}">备注：{{item.remark}}</view>
+    <view class="order-foot"><text class="muted">点订单可模拟状态推进</text><text class="price big">¥{{item.total}}</text></view>
+  </view>
+</view>

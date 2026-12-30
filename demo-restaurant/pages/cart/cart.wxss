@@ -1,0 +1,8 @@
+.row { display: flex; align-items: center; gap: 20rpx; padding: 20rpx 0; border-bottom: 1rpx solid #F5E6DA; }
+.row-emoji { font-size: 64rpx; width: 96rpx; height: 96rpx; line-height: 96rpx; text-align: center; background: #FFF3E0; border-radius: 16rpx; }
+.row-main { flex: 1; }
+.row-name { font-size: 32rpx; font-weight: bold; margin-bottom: 8rpx; }
+.clear { text-align: right; color: #A1887F; font-size: 26rpx; padding-top: 20rpx; }
+.total-row { display: flex; justify-content: space-between; align-items: center; }
+.big { font-size: 40rpx; }
+.go-menu { margin: 40rpx 80rpx 0; }

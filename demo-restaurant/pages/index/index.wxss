@@ -1,0 +1,18 @@
+.hero {
+  background: linear-gradient(160deg, #E74C3C, #922B21);
+  color: #FFF3E0; text-align: center; padding: 56rpx 24rpx 48rpx;
+}
+.hero-emoji { font-size: 88rpx; }
+.hero-name { font-size: 56rpx; font-weight: bold; letter-spacing: 6rpx; margin: 12rpx 0; }
+.hero-slogan { font-size: 28rpx; opacity: 0.9; }
+.hero-meta { margin-top: 16rpx; font-size: 26rpx; background: rgba(255,255,255,0.18); display: inline-block; padding: 8rpx 28rpx; border-radius: 999rpx; }
+.shop-info .info-row { display: flex; justify-content: space-between; padding: 14rpx 0; border-bottom: 1rpx solid #F5E6DA; }
+.shop-info .info-row:last-child { border-bottom: none; }
+.phone { color: #C0392B; }
+.section-title { font-size: 36rpx; font-weight: bold; margin: 12rpx 0 20rpx; }
+.dish { display: flex; gap: 24rpx; }
+.dish-emoji { font-size: 88rpx; width: 128rpx; height: 128rpx; line-height: 128rpx; text-align: center; background: #FFF3E0; border-radius: 20rpx; }
+.dish-main { flex: 1; }
+.dish-name { font-size: 32rpx; font-weight: bold; margin-bottom: 8rpx; }
+.tag { font-size: 22rpx; background: #C0392B; color: #fff; padding: 2rpx 14rpx; border-radius: 999rpx; font-weight: normal; }
+.dish-bottom { display: flex; justify-content: space-between; margin-top: 14rpx; }

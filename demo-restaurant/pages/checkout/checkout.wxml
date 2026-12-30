@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="card">
+    <view class="card-title">🧾 订单明细</view>
+    <view class="line" wx:for="{{items}}" wx:key="id">
+      <text>{{item.emoji}} {{item.name}} × {{item.qty}}</text>
+      <text class="price">¥{{item.subtotal}}</text>
+    </view>
+    <view class="line total-line"><text>合计</text><text class="price big">¥{{total}}</text></view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">🪑 就餐信息</view>
+    <view class="form-row">
+      <text class="label">桌号</text>
+      <input class="input" placeholder="如：A03" value="{{tableNo}}" bindinput="onTableInput" />
+    </view>
+    <view class="form-row">
+      <text class="label">辣度</text>
+      <picker mode="selector" range="{{tastes}}" value="{{tasteIndex}}" bindchange="onTasteChange">
+        <view class="picker">{{tastes[tasteIndex]}} ›</view>
+      </picker>
+    </view>
+    <view class="form-row">
+      <text class="label">备注</text>
+      <input class="input" placeholder="如：不要香菜、少放盐" value="{{remark}}" bindinput="onRemarkInput" />
+    </view>
+  </view>
+
+  <view class="btn-primary" bindtap="submitOrder">提交订单 · ¥{{total}}</view>
+  <view class="muted tip">演示版不产生真实支付，提交后可在「订单」页查看。</view>
+</view>

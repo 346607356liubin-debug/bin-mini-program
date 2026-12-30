@@ -1,0 +1,29 @@
+<view class="hero">
+  <view class="hero-emoji">🏮</view>
+  <view class="hero-name">{{shop.name}}</view>
+  <view class="hero-slogan">{{shop.slogan}}</view>
+  <view class="hero-meta">⭐ {{shop.rating}} 分 · {{shop.monthlySales}}</view>
+</view>
+
+<view class="container">
+  <view class="card shop-info">
+    <view class="info-row"><text>📍 地址</text><text>{{shop.address}}</text></view>
+    <view class="info-row"><text>🕙 营业时间</text><text>{{shop.hours}}</text></view>
+    <view class="info-row" bindtap="callShop"><text>📞 电话</text><text class="phone">{{shop.phone}}</text></view>
+  </view>
+
+  <view class="section-title">🔥 招牌菜</view>
+  <view class="card dish" wx:for="{{hotDishes}}" wx:key="id">
+    <view class="dish-emoji">{{item.emoji}}</view>
+    <view class="dish-main">
+      <view class="dish-name">{{item.name}} <text class="tag">{{item.tag}}</text></view>
+      <view class="muted">{{item.desc}}</view>
+      <view class="dish-bottom">
+        <text class="price">¥{{item.price}}</text>
+        <text class="muted">月售 {{item.sales}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="btn-primary" bindtap="goMenu">开始点餐</view>
+</view>

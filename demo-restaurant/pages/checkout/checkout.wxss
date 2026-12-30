@@ -1,0 +1,10 @@
+.card-title { font-size: 34rpx; font-weight: bold; margin-bottom: 20rpx; }
+.line { display: flex; justify-content: space-between; padding: 14rpx 0; border-bottom: 1rpx solid #F5E6DA; }
+.total-line { border-bottom: none; font-weight: bold; }
+.big { font-size: 40rpx; }
+.form-row { display: flex; align-items: center; padding: 20rpx 0; border-bottom: 1rpx solid #F5E6DA; }
+.form-row:last-child { border-bottom: none; }
+.label { width: 120rpx; font-weight: bold; }
+.input { flex: 1; }
+.picker { color: #C0392B; }
+.tip { text-align: center; margin-top: 24rpx; }

@@ -1,0 +1,33 @@
+<view class="menu-layout">
+  <scroll-view class="side" scroll-y>
+    <view wx:for="{{categories}}" wx:key="id"
+          class="side-item {{activeCategory === item.id ? 'active' : ''}}"
+          data-id="{{item.id}}" bindtap="switchCategory">{{item.name}}</view>
+  </scroll-view>
+
+  <scroll-view class="main" scroll-y>
+    <view class="dish" wx:for="{{dishList}}" wx:key="id">
+      <view class="dish-emoji">{{item.emoji}}</view>
+      <view class="dish-main">
+        <view class="dish-name">{{item.name}} <text class="tag" wx:if="{{item.tag}}">{{item.tag}}</text></view>
+        <view class="muted">{{item.desc}}</view>
+        <view class="muted">月售 {{item.sales}}</view>
+        <view class="dish-bottom">
+          <text class="price">¥{{item.price}}</text>
+          <view class="stepper">
+            <view class="step-btn" wx:if="{{item.qty > 0}}" data-id="{{item.id}}" data-delta="{{-1}}" bindtap="changeQty">−</view>
+            <text class="step-num" wx:if="{{item.qty > 0}}">{{item.qty}}</text>
+            <view class="step-btn plus" data-id="{{item.id}}" data-delta="{{1}}" bindtap="changeQty">+</view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="bottom-space"></view>
+  </scroll-view>
+</view>
+
+<view class="cart-bar" wx:if="{{cartCount > 0}}" bindtap="goCart">
+  <text>🛒 已选 {{cartCount}} 件</text>
+  <text class="cart-total">¥{{cartTotal}}</text>
+  <text class="cart-go">去结算 ›</text>
+</view>

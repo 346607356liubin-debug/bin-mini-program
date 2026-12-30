@@ -1,0 +1,20 @@
+.menu-layout { display: flex; height: 100vh; }
+.side { width: 190rpx; background: #FBE9E7; height: 100%; }
+.side-item { padding: 34rpx 20rpx; text-align: center; font-size: 28rpx; color: #6D4C41; }
+.side-item.active { background: #FFF7ED; color: #C0392B; font-weight: bold; border-left: 8rpx solid #C0392B; }
+.main { flex: 1; height: 100%; padding: 24rpx; box-sizing: border-box; }
+.dish { display: flex; gap: 22rpx; background: #fff; border-radius: 20rpx; padding: 24rpx; margin-bottom: 22rpx; box-shadow: 0 4rpx 16rpx rgba(192,57,43,0.08); }
+.dish-emoji { font-size: 80rpx; width: 120rpx; height: 120rpx; line-height: 120rpx; text-align: center; background: #FFF3E0; border-radius: 18rpx; }
+.dish-main { flex: 1; }
+.dish-name { font-size: 32rpx; font-weight: bold; margin-bottom: 6rpx; }
+.tag { font-size: 22rpx; background: #C0392B; color: #fff; padding: 2rpx 14rpx; border-radius: 999rpx; font-weight: normal; }
+.dish-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 12rpx; }
+.bottom-space { height: 140rpx; }
+.cart-bar {
+  position: fixed; left: 24rpx; right: 24rpx; bottom: 32rpx;
+  background: #3E2723; color: #FFF3E0; border-radius: 999rpx;
+  padding: 26rpx 40rpx; display: flex; justify-content: space-between; align-items: center;
+  box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.25); font-size: 30rpx;
+}
+.cart-total { font-weight: bold; font-size: 38rpx; }
+.cart-go { background: #E74C3C; padding: 10rpx 30rpx; border-radius: 999rpx; }
